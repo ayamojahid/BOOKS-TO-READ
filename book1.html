@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To Kill a Mockingbird</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+
+    .book-container {
+      display: flex;           /* met image et texte sur la même ligne */
+      gap: 20px;               /* espace entre image et texte */
+      align-items: stretch;    /* le texte prend toute la hauteur de l'image */
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .book-container img {
+      width: 40%;              /* l'image prend 40% du container */
+      height: auto;
+      border-radius: 8px;
+      object-fit: cover;       /* recadre l'image pour remplir la hauteur */
+    }
+
+    .book-text {
+      width: 60%;              /* texte prend 60% du container */
+      line-height: 1.6;
+      white-space: pre-line;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between; /* bouton en bas du texte */
+    }
+
+    a {
+      display: inline-block;
+      margin-top: 15px;
+      text-decoration: none;
+      color: white;
+      background-color: #5A3E2B;
+      padding: 10px 15px;
+      border-radius: 5px;
+      align-self: flex-start;
+    }
+
+    a:hover {
+      background-color: #7a543f;
+    }
+
+  </style>
+</head>
+<body>
+
+  <h1>To Kill a Mockingbird</h1>
+
+  <div class="book-container">
+    <img src="pics/book1.webp" alt="book1">
+    <div class="book-text">
+      <p>
+Title: To Kill a Mockingbird
+Author: Harper Lee
+Published: 1960
+To Kill a Mockingbird is a classic of modern American literature that explores themes of morality, social justice, and human compassion.
+Set in the racially segregated town of Maycomb, Alabama during the 1930s, the novel is narrated by Scout Finch, a young girl whose father,
+Atticus Finch, is a principled lawyer.
+The story centers around the trial of Tom Robinson, a Black man falsely accused of raping a white woman, 
+Mayella Ewell. Through the eyes of Scout, the novel explores the deep-seated racism, prejudice, and injustice of the American South,
+but also highlights courage, empathy, and the moral growth of both children and adults.
+Beyond its social critique, the novel is a poignant coming-of-age story.
+Scout and her brother Jem navigate childhood innocence, learning valuable lessons about fairness, 
+kindness, and the complexities of human nature. Their father, Atticus, serves as a moral compass, 
+demonstrating integrity and the importance of standing up for what is right, even when society resists.
+Harper Lee's writing is celebrated for its warmth, humor, and richly drawn characters, 
+as well as its unflinching portrayal of societal flaws. To Kill a Mockingbird remains a profound exploration of ethics,
+empathy, and the human condition, 
+making it a timeless work that continues to resonate with readers around the world.
+      </p>
+      <a href="pdf/to kill mockingbird.pdf" target="_blank">Open PDF</a>
+    </div>
+  </div>
+
+</body>
+</html>

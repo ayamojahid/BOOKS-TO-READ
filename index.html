@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Books to read</title>
+    <link rel="import" href="pics/logo.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+<header>
+    <img src="pics/logo.png" alt="logo">
+    <button class="menu-toggle">
+  <i class="fas fa-bars"></i>
+</button>
+
+    <nav>
+<ul>
+<li><a href="#Home">Home</a></li>
+  <li><a href="#Categories">Categories</a></li>
+  <li><a href="#Books">Books</a></li>
+  <li><a href="#About">About</a></li>
+  <li><a href="#Contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+
+<section class="hero"  id="Home">
+    <h1>Discover Your Next Great To Read</h1>
+    <h2>Explore the world of amazing books</h2>
+    <button>Browse Books</button>
+</section>
+
+
+<section id="Categories">
+<h1>Books Categories</h1>
+
+ <div class="book-list">
+
+<div class="category">
+        <i class="fas fa-book"></i>
+        <p>Fiction</p>
+    </div>
+    <div class="category">
+        <i class="fas fa-file-alt"></i>
+        <p>Non-Fiction</p>
+    </div>
+    <div class="category">
+        <i class="fas fa-magnifying-glass"></i>
+        <p>Mystery</p>
+    </div>
+    <div class="category">
+        <i class="fas fa-rocket"></i>
+        <p>Sci-Fi</p>
+    </div>
+    <div class="category">
+        <i class="fas fa-hat-wizard"></i>
+        <p>Fantasy</p>
+    </div>
+    <div class="category">
+        <i class="fas fa-heart"></i>
+        <p>Romance</p>
+    </div>
+    <div class="category">
+        <i class="fas fa-ghost"></i>
+        <p>Horror</p>
+    </div>
+    <div class="category">
+        <i class="fas fa-child"></i>
+        <p>Young Adult</p>
+    </div>
+    </div>
+</section>
+
+
+<section id="Books">
+<h1>Popular Books</h1>
+<div class="books-pdf">
+
+<div class="book">
+<img src="pics/book1.webp" alt="book1" class="img">
+<h3> To kill a mockingbird</h3>
+<p>by Harper Lee</p>
+<button onclick="openBook()">View Details</button>
+</div>
+
+
+<div class="book">
+<img src="pics/book2.webp" alt="book2" class="img">
+<h3> The Director</h3>
+<p>by Daniel Kehlmann</p>
+<button>View Details</button>
+</div>
+
+
+<div class="book">
+<img src="pics/book3.webp" alt="book3" class="img">
+<h3> The Loneliness of Sonia and Sunny</h3>
+<p>by Kiran Desai</p>
+<button>View Details</button>
+</div>
+
+
+
+<div class="book">
+<img src="pics/book4.webp" alt="book4" class="img">
+<h3> A Marriage at Sea</h3>
+<p>by Sophie Elmhirst</p>
+<button>View Details</button>
+</div>
+
+
+<div class="book">
+<img src="pics/book5.webp" alt="book5" class="img">
+<h3> Mother Emanuel</h3>
+<p>by Kevin Sack</p>
+<button>View Details</button>
+</div>
+
+
+<div class="book">
+<img src="pics/book6.webp" alt="book6" class="img">
+<h3> Wild Thing</h3>
+<p>by Sue Prideaux</p>
+<button>View Details</button>
+</div>
+
+</div>
+</section>
+
+
+<section id="About">
+ <div class="about">
+<h1>About Us</h1>
+<p>         
+     Welcome to Books to read, your cozy corner for book lovers. Dive into a world of stories, adventures, and knowledge with us.
+     Discover new favorites, timeless classics, and hidden gems.Join our community and share your love for reading.
+     Let your imagination soar and enjoy the journey one page at a time!</p>
+<button>Learn More</button>
+</div>
+</section>
+
+
+<section id="Contact">
+    <div class="contact">
+        <h1>Contact Us</h1>
+       <input id="cont" type="text" placeholder="Your Name">
+       <input id="cont" type="email" placeholder="Your Email"> <br>
+    <textarea id="cont" placeholder="Your Message" required></textarea><br>
+       <button>Send Message</button>
+    </div>
+
+</section>
+
+
+<footer>
+    <div>
+  <p>&copy; 2025    BOOKS TO READ. All rights reserved. AYA MOJAHID</p>
+
+  <p>Follow us on : </p>
+
+    <a href="https://www.facebook.com" target="_blank" 
+       style="text-decoration: none; display: inline-block; margin: 5px; padding: 10px 15px; background-color: #3b5998; color: white; border-radius: 8px; font-weight: bold;">
+      <i class="fab fa-facebook-f"></i> Facebook
+    </a>
+
+       <!-- Instagram -->
+    <a href="https://www.instagram.com" target="_blank" 
+       style="text-decoration: none; display: inline-block; margin: 5px; padding: 10px 15px; background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); color: white; border-radius: 8px; font-weight: bold;">
+      <i class="fab fa-instagram"></i> Instagram
+    </a>
+
+    <!-- GitHub -->
+    <a href="https://github.com/ayamojahid" target="_blank" 
+       style="text-decoration: none; display: inline-block; margin: 5px; padding: 10px 15px; background-color: #333; color: white; border-radius: 8px; font-weight: bold;">
+      <i class="fab fa-github"></i> GitHub </a>
+      
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
